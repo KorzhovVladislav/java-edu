@@ -1,9 +1,10 @@
-package pro.korgo.education.java.booking.model;
+package pro.korgo.education.java.booking.dto;
 
 import jakarta.validation.constraints.Future;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
+import pro.korgo.education.java.booking.payment.model.PaymentType;
 
 import java.math.BigDecimal;
 import java.time.Instant;

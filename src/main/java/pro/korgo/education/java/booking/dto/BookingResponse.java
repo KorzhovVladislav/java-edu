@@ -1,4 +1,6 @@
-package pro.korgo.education.java.booking.model;
+package pro.korgo.education.java.booking.dto;
+
+import pro.korgo.education.java.booking.payment.model.PaymentStatus;
 
 import java.time.Instant;
 import java.util.UUID;
